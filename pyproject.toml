@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canadian-estate-probate-tax-simulator"
+version = "0.1.0"
+description = "Zero-dependency Ontario Estate Administration Tax (Probate) & CRA Deemed-Disposition Terminal Tax Simulator."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+dependencies = []
+
+[project.scripts]
+canadian-estate-probate-tax-simulator = "ca_estate_sim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
